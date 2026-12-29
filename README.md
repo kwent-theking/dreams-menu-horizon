@@ -8,7 +8,7 @@ The port is free and always will be.
 
 ## Download
 
-Get `dreamsmenu-1.3.7-fbf1ec3.hmod` from [Releases](https://github.com/kwent-theking/dreams-menu-horizon/releases).
+Get `dreamsmenu-1.3.7-fbf1ec3.hmod` from [Releases](https://github.com/kwent1/dreams-menu-horizon/releases).
 
 It is for Horizon with Minecraft 26.4.1, Nightly of December 29, 2026 (`fbf1ec3`). It is a native mod, so it only fits
 that Nightly, and the launcher builds it on your computer. The last part of the file's name is the Nightly's commit.
@@ -76,7 +76,7 @@ for joining and leaving a world, and the kick and ban scenes can be skipped.
 
 ## Problems
 
-Found a bug in the port? [Open an issue here](https://github.com/kwent-theking/dreams-menu-horizon/issues). Please don't
+Found a bug in the port? [Open an issue here](https://github.com/kwent1/dreams-menu-horizon/issues). Please don't
 report it to MrDmCreeepeR.
 
 ## The original
