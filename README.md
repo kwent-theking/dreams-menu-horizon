@@ -8,9 +8,9 @@ The port is free and always will be.
 
 ## Download
 
-Get `dreamsmenu-1.3.7-fbf1ec3.hmod` from [Releases](https://github.com/kwent1/dreams-menu-horizon/releases).
+Get `dreamsmenu-1.3.8-66610a2.hmod` from [Releases](https://github.com/kwent1/dreams-menu-horizon/releases).
 
-It is for Horizon with Minecraft 26.4.1, Nightly of December 29, 2026 (`fbf1ec3`). It is a native mod, so it only fits
+It is for Horizon with Minecraft 26.4.1, Nightly of December 30, 2026 (`66610a2`). It is a native mod, so it only fits
 that Nightly, and the launcher builds it on your computer. The last part of the file's name is the Nightly's commit.
 
 1. Close the game and put the file in the `horizon-native-mods` folder of your instance.
@@ -66,10 +66,10 @@ for joining and leaving a world, and the kick and ban scenes can be skipped.
 
 ## Build proof
 
-`dreamsmenu-1.3.7-fbf1ec3.hmod`, SHA-256 `bd9ad71e906b5282c5791ab62fdcabaaad105c1951bb1538791b69ade0b1bce1`
+`dreamsmenu-1.3.8-66610a2.hmod`, SHA-256 `807a5d50075d2caf418f67830c95787a85107677b0d2f4bad65e70a8d3639e14`
 
 - `cargo horizon-mod check`: passed, format
-  `native-1/fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6/4b21053b491513f3991272cca1898e39889de06c`.
+  `native-1/66610a21ef0f07dd79a9c333f58d96a10c3b4186/4b21053b491513f3991272cca1898e39889de06c`.
 - Built with Horizon's launcher against exactly that Nightly on Linux x86-64: "Your mods are built". The game started
   with it, and the menu, the planets and the cutscene for joining a world were played.
 - `cargo test`: 130 passed.
