@@ -8,7 +8,7 @@ The port is free and always will be.
 
 ## Download
 
-Get `dreamsmenu-1.3.7-update1-66610a2.hmod` from [Releases](https://github.com/kwent1/dreams-menu-horizon/releases).
+Get `dreamsmenu-1.3.7-update2-66610a2.hmod` from [Releases](https://github.com/kwent1/dreams-menu-horizon/releases).
 
 It is for Horizon with Minecraft 26.4.1, Nightly of December 30, 2026 (`66610a2`). It is a native mod, so it only fits
 that Nightly, and the launcher builds it on your computer. The last part of the file's name is the Nightly's commit.
@@ -66,12 +66,12 @@ for joining and leaving a world, and the kick and ban scenes can be skipped.
 
 ## Build proof
 
-`dreamsmenu-1.3.7-update1-66610a2.hmod`, SHA-256 `3d9aee9669a3d5be92b3f372d604104752b3d4122e3004032db03b18e834ffb1`
+`dreamsmenu-1.3.7-update2-66610a2.hmod`, SHA-256 `5e2070327deec80e7fe25004a8c145f7cb9d35a7abda8bc4f1bedf6b9847fdde`
 
 - `cargo horizon-mod check`: passed, format
   `native-1/66610a21ef0f07dd79a9c333f58d96a10c3b4186/4b21053b491513f3991272cca1898e39889de06c`.
 - Built with Horizon's launcher against exactly that Nightly on Linux x86-64: "Your mods are built". The game started
-  with it, and the menu, the planets and the cutscene for joining a world were played.
+  with it, alone and beside five other mods, and the menu and the cutscene for joining a world were checked.
 - `cargo test`: 130 passed.
 
 ## Problems
